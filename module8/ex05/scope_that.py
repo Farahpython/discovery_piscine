@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 
-def add_one(x):
-    return (x + 1)
+def add_one(number):
+    number = number + 1
 
-number = 5
-
-print(add_one(number))
-print(number)
+x = 5
+print (x)
+add_one(x)
+print (x)
