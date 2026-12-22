@@ -9,7 +9,7 @@ def shrink(str):
     return str[:8]
 
 def enlarge(str):
-    while len(str) <= 8:
+    while len(str) < 8:
         str += "Z"
     return str
 
